@@ -1,0 +1,28 @@
+rank,slug,name,creator,omniscience_index,index_steps,gap_to_next_steps,gap_to_next_index_points,min_regrades_to_flip,h_pp_to_flip,next_slug,next_name
+1,claude-opus-5-5,"Claude Opus 5.5 (Max, Default Fallback)",anthropic,46.4166666667,2785,178,2.9666666667,90,2.966667,claude-fable-5-1,"Claude Fable 5.1 (Max, Default Fallback)"
+2,claude-fable-5-1,"Claude Fable 5.1 (Max, Default Fallback)",anthropic,43.4500000000,2607,3,0.0500000000,2,0.050000,gpt-6-astra,GPT-6 Astra (Max)
+3,gpt-6-astra,GPT-6 Astra (Max),openai,43.4000000000,2604,63,1.0500000000,32,1.050000,gemini-4-argon,Gemini 4 Argon (High)
+4,gemini-4-argon,Gemini 4 Argon (High),google,42.3500000000,2541,49,0.8166666667,25,0.816667,gpt-6-1-sol,GPT-6.1 Sol (Max)
+5,gpt-6-1-sol,GPT-6.1 Sol (Max),openai,41.5333333333,2492,554,9.2333333333,278,9.233333,claude-sonnet-5-5,"Claude Sonnet 5.5 (Max, Default Fallback)"
+6,claude-sonnet-5-5,"Claude Sonnet 5.5 (Max, Default Fallback)",anthropic,32.3000000000,1938,16,0.2666666667,9,0.266667,grok-4-7,Grok 4.7 (Xhigh)
+7,grok-4-7,Grok 4.7 (Xhigh),xai,32.0333333333,1922,113,1.8833333333,57,1.883333,muse-wonder-full,Muse Wonder Full (Max)
+8,muse-wonder-full,Muse Wonder Full (Max),meta,30.1500000000,1809,22,0.3666666667,12,0.366667,gpt-6-1-terra,GPT-6.1 Terra (Max)
+9,gpt-6-1-terra,GPT-6.1 Terra (Max),openai,29.7833333333,1787,14,0.2333333333,8,0.233333,gemini-3-8-flash,Gemini 3.8 Flash (High)
+10,gemini-3-8-flash,Gemini 3.8 Flash (High),google,29.5500000000,1773,2,0.0333333333,2,0.033333,kimi-k3-1-pro,Kimi K3.1 Pro
+11,kimi-k3-1-pro,Kimi K3.1 Pro,kimi,29.5166666667,1771,242,4.0333333333,122,4.033333,muse-wonder,Muse Wonder (Max)
+12,muse-wonder,Muse Wonder (Max),meta,25.4833333333,1529,50,0.8333333333,26,0.833333,muse-spark-open,Muse Spark Open (Xhigh)
+13,muse-spark-open,Muse Spark Open (Xhigh),meta,24.6500000000,1479,496,8.2666666667,249,8.266667,step-5,Step 5 Preview
+14,step-5,Step 5 Preview,stepfun,16.3833333333,983,50,0.8333333333,26,0.833333,minimax-m3-1-flash,MiniMax-M3.1-Flash
+15,minimax-m3-1-flash,MiniMax-M3.1-Flash,minimax,15.5500000000,933,75,1.2500000000,38,1.250000,glm-5-3,GLM-5.3 (Max)
+16,glm-5-3,GLM-5.3 (Max),zai,14.3000000000,858,139,2.3166666667,70,2.316667,qwen3-8-max,Qwen3.8 Max (0902)
+17,qwen3-8-max,Qwen3.8 Max (0902),alibaba,11.9833333333,719,79,1.3166666667,40,1.316667,claude-haiku-5-5,Claude Haiku 5.5 (Max)
+18,claude-haiku-5-5,Claude Haiku 5.5 (Max),anthropic,10.6666666667,640,137,2.2833333333,69,2.283333,mimo-v2-6-pro,MiMo-V2.6-Pro
+19,mimo-v2-6-pro,MiMo-V2.6-Pro,xiaomi,8.3833333333,503,221,3.6833333333,111,3.683333,deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017 (Max)
+20,deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017 (Max),deepseek,4.7000000000,282,162,2.7000000000,82,2.700000,inkling,Inkling (Xhigh)
+21,inkling,Inkling (Xhigh),thinking-machines,2.0000000000,120,30,0.5000000000,16,0.500000,reflection-beam,Beam 1.0
+22,reflection-beam,Beam 1.0,reflection,1.5000000000,90,51,0.8500000000,26,0.850000,gpt-6-luna,GPT-6 Luna (Max)
+23,gpt-6-luna,GPT-6 Luna (Max),openai,0.6500000000,39,217,3.6166666667,109,3.616667,k2-horizon-375b-a23b,K2 Horizon 375B A23B
+24,k2-horizon-375b-a23b,K2 Horizon 375B A23B,ifm,-2.9666666667,-178,75,1.2500000000,38,1.250000,nemotron-3-5-super-vl,Nemotron 3.5 Super VL
+25,nemotron-3-5-super-vl,Nemotron 3.5 Super VL,nvidia,-4.2166666667,-253,65,1.0833333333,33,1.083333,mistral-large-4,Mistral Large 4 Preview
+26,mistral-large-4,Mistral Large 4 Preview,mistral,-5.3000000000,-318,281,4.6833333333,141,4.683333,qwen3-8-27b,Qwen3.8 27B (Xhigh)
+27,qwen3-8-27b,Qwen3.8 27B (Xhigh),alibaba,-9.9833333333,-599,,,,,,

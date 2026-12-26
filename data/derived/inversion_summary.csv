@@ -1,0 +1,2 @@
+n_models,total_unordered_pairs,n_pairs_equal_accuracy,n_inversions,share_of_all_pairs,criterion,largest_d_HR_pp,median_d_HR_pp
+27,351,0,84,0.23931623931623933,c_A > c_B AND i_A <= i_B AND HR_A > HR_B,42.29764837378574,11.208787784420892

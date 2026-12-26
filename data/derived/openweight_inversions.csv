@@ -1,0 +1,6 @@
+more_accurate,less_accurate,d_accuracy_pp,d_incorrect_pp,d_hr_pp
+step-5,qwen3-8-27b,25.95,-0.42,12.73
+step-5,nemotron-3-5-super-vl,18.25,-2.35,7.17
+mimo-v2-6-pro,nemotron-3-5-super-vl,11.57,-1.03,4.78
+glm-5-3,k2-horizon-375b-a23b,15.67,-1.60,3.70
+step-5,mimo-v2-6-pro,6.68,-1.32,2.39

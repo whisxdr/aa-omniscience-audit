@@ -1,0 +1,3 @@
+analysis,n,k_covariates,alpha_two_sided,power,z_alpha,z_beta,sqrt_n_minus_3_minus_k,r_min_partial,r_min_squared,formula,note
+primary (n = rows with price_1m_output > 0),25,1,0.05,0.8,1.959963984540054,0.8416212335729143,4.58257569495584,0.5450809287304434,0.2971132188656428,"r_min = tanh( (z_{1-alpha/2} + z_{1-beta}) / sqrt(n - 3 - k) ), k = number of partialled-out covariates (Fisher z, variance 1/(n-3-k))",pre-registered sample
+sensitivity (all 27 rows),27,1,0.05,0.8,1.959963984540054,0.8416212335729143,4.795831523312719,0.5256903151516702,0.2763503074442623,"r_min = tanh( (z_{1-alpha/2} + z_{1-beta}) / sqrt(n - 3 - k) ), k = number of partialled-out covariates (Fisher z, variance 1/(n-3-k))",shows the two excluded rows do not drive the bound

@@ -1,0 +1,11 @@
+quantity,value,definition
+min_published_HR,0.1506986027944112,lowest published hallucination rate among the 27 models
+p_range_low,0.008333333333333304,minimum observed partial share p
+p_range_high,0.03749999999999998,maximum observed partial share p
+i_over_p_plus_i_min,0.6681415929203541,minimum of i/(p+i)
+i_over_p_plus_i_median,0.9339250493096647,median of i/(p+i)
+i_over_p_plus_i_max,0.9653870358716166,maximum of i/(p+i)
+swing_base_feasible,191,eligible pairs whose substitution leaves abstention share >= 0
+swing_attempts_inversions,3,"inversions of i/(1-a) under the swing (more accurate model at p_min, less accurate at p_max)"
+swing_literal_inversions,188,inversions of i/(p+i) under the same swing; NOT the quantity in the row above
+rho_HR_attempts,0.1916971916971917,Spearman correlation between the published rate and i/(1-a)

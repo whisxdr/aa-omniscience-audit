@@ -1,0 +1,8 @@
+check,value,threshold,passed,note
+max |HR - (Acc - OI/100)/(1-Acc)|,0.0,1e-09,True,"validated identity, 27/27"
+max |OI_lambda=1 - omniscience_index|,3.552713678800501e-15,1e-09,True,internal consistency of OI_lambda
+max |reconstructed HR - published hallucination_rate|,8.881784197001252e-16,1e-09,True,
+max |c+i+a+p - 1|,1.1102230246251565e-16,1e-09,True,share partition
+min p (partial share),-0.0,1e-09,True,"range [0.008333, 0.037500]"
+n models with p < 0 beyond tolerance,0.0,0.0,True,slugs: none
+n undefined statistics,0.0,0.0,True,none: every requested statistic is defined for all 27 models

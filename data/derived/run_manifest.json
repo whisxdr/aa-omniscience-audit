@@ -1,0 +1,25 @@
+{
+  "alpha": 0.05,
+  "analysis_plan": "docs/07-analysis-plan.md",
+  "bootstrap_B": 10000,
+  "bootstrap_unit": "model (not item)",
+  "ci_method": "percentile",
+  "input": "data/frozen/aa_omniscience_2026-10-27.csv",
+  "input_sha256": "6a680c177ffaf6a3068f9aaf11f83c78a771521c9f62284a9a01e01be19ebad4",
+  "lambdas": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "n_price_usable": 25,
+  "n_rows": 27,
+  "note": "Deterministic: no wall-clock recorded. Re-running yields byte-identical outputs.",
+  "power": 0.8,
+  "seed": 20261027,
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.0",
+    "python": "3.13.15",
+    "scipy": "1.18.1"
+  }
+}

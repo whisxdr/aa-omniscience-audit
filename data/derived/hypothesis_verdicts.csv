@@ -1,0 +1,7 @@
+id,claim,statistic,value,ci,threshold,verdict
+H1,OI and HR order the 27 models materially differently,"rho(OI,HR)",0.05433455433455433,"[-0.365, 0.455]",rho_hi < 0.95,supported
+H2,HR is not a faithful ranking of absolute error,"rho(i,HR)",0.6849816849816849,"[0.341, 0.886]",rho_hi < 0.95,supported
+H3,higher-accuracy models tend to show higher reported HR,"rho(c,HR)",0.525030525030525,"[0.189, 0.749]",rho_lo > 0,supported
+H4,reliability ordering depends on the penalty weight lambda,"rho(OI_0.5,OI_2)",0.8656898656898656,"[0.709, 0.928]",rho_hi < 0.95,supported
+H5,"at least one inversion exists (more accurate, no more error, higher HR)",inversion count,84.0,"census of the snapshot, no interval",count >= 1,supported
+H6,sign of OI is determined by the 50% accuracy line,sign-theorem violations,0.0,exact arithmetic,violations == 0,supported

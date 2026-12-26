@@ -1,0 +1,28 @@
+rank,slug,name,creator,OI,index_steps,next_slug,next_name,gap_to_next_steps,gap_to_next_pp,min_regrades_to_flip,h_pp_to_flip
+1,claude-opus-5-5,"Claude Opus 5.5 (Max, Default Fallback)",anthropic,46.4166666666667,2785,claude-fable-5-1,"Claude Fable 5.1 (Max, Default Fallback)",178.0,2.966666666666667,90.0,2.966666666666667
+2,claude-fable-5-1,"Claude Fable 5.1 (Max, Default Fallback)",anthropic,43.45,2607,gpt-6-astra,GPT-6 Astra (Max),3.0,0.05,2.0,0.05
+3,gpt-6-astra,GPT-6 Astra (Max),openai,43.4,2604,gemini-4-argon,Gemini 4 Argon (High),63.0,1.05,32.0,1.05
+4,gemini-4-argon,Gemini 4 Argon (High),google,42.35,2541,gpt-6-1-sol,GPT-6.1 Sol (Max),49.0,0.8166666666666667,25.0,0.8166666666666667
+5,gpt-6-1-sol,GPT-6.1 Sol (Max),openai,41.5333333333333,2492,claude-sonnet-5-5,"Claude Sonnet 5.5 (Max, Default Fallback)",554.0,9.233333333333333,278.0,9.233333333333333
+6,claude-sonnet-5-5,"Claude Sonnet 5.5 (Max, Default Fallback)",anthropic,32.3,1938,grok-4-7,Grok 4.7 (Xhigh),16.0,0.26666666666666666,9.0,0.26666666666666666
+7,grok-4-7,Grok 4.7 (Xhigh),xai,32.0333333333333,1922,muse-wonder-full,Muse Wonder Full (Max),113.0,1.8833333333333333,57.0,1.8833333333333333
+8,muse-wonder-full,Muse Wonder Full (Max),meta,30.15,1809,gpt-6-1-terra,GPT-6.1 Terra (Max),22.0,0.36666666666666664,12.0,0.36666666666666664
+9,gpt-6-1-terra,GPT-6.1 Terra (Max),openai,29.7833333333333,1787,gemini-3-8-flash,Gemini 3.8 Flash (High),14.0,0.23333333333333334,8.0,0.23333333333333334
+10,gemini-3-8-flash,Gemini 3.8 Flash (High),google,29.549999999999997,1773,kimi-k3-1-pro,Kimi K3.1 Pro,2.0,0.03333333333333333,2.0,0.03333333333333333
+11,kimi-k3-1-pro,Kimi K3.1 Pro,kimi,29.5166666666667,1771,muse-wonder,Muse Wonder (Max),242.0,4.033333333333333,122.0,4.033333333333333
+12,muse-wonder,Muse Wonder (Max),meta,25.483333333333295,1529,muse-spark-open,Muse Spark Open (Xhigh),50.0,0.8333333333333334,26.0,0.8333333333333334
+13,muse-spark-open,Muse Spark Open (Xhigh),meta,24.65,1479,step-5,Step 5 Preview,496.0,8.266666666666667,249.0,8.266666666666667
+14,step-5,Step 5 Preview,stepfun,16.3833333333333,983,minimax-m3-1-flash,MiniMax-M3.1-Flash,50.0,0.8333333333333334,26.0,0.8333333333333334
+15,minimax-m3-1-flash,MiniMax-M3.1-Flash,minimax,15.549999999999997,933,glm-5-3,GLM-5.3 (Max),75.0,1.25,38.0,1.25
+16,glm-5-3,GLM-5.3 (Max),zai,14.3,858,qwen3-8-max,Qwen3.8 Max (0902),139.0,2.316666666666667,70.0,2.316666666666667
+17,qwen3-8-max,Qwen3.8 Max (0902),alibaba,11.983333333333302,719,claude-haiku-5-5,Claude Haiku 5.5 (Max),79.0,1.3166666666666667,40.0,1.3166666666666667
+18,claude-haiku-5-5,Claude Haiku 5.5 (Max),anthropic,10.666666666666702,640,mimo-v2-6-pro,MiMo-V2.6-Pro,137.0,2.283333333333333,69.0,2.283333333333333
+19,mimo-v2-6-pro,MiMo-V2.6-Pro,xiaomi,8.383333333333326,503,deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017 (Max),221.0,3.683333333333333,111.0,3.683333333333333
+20,deepseek-v4-1-flash-1017,DeepSeek V4.1 Flash 1017 (Max),deepseek,4.699999999999998,282,inkling,Inkling (Xhigh),162.0,2.7,82.0,2.7
+21,inkling,Inkling (Xhigh),thinking-machines,2.0000000000000018,120,reflection-beam,Beam 1.0,30.0,0.5,16.0,0.5
+22,reflection-beam,Beam 1.0,reflection,1.5000000000000013,90,gpt-6-luna,GPT-6 Luna (Max),51.0,0.85,26.0,0.85
+23,gpt-6-luna,GPT-6 Luna (Max),openai,0.6500000000000006,39,k2-horizon-375b-a23b,K2 Horizon 375B A23B,217.0,3.6166666666666667,109.0,3.6166666666666667
+24,k2-horizon-375b-a23b,K2 Horizon 375B A23B,ifm,-2.9666666666666703,-178,nemotron-3-5-super-vl,Nemotron 3.5 Super VL,75.0,1.25,38.0,1.25
+25,nemotron-3-5-super-vl,Nemotron 3.5 Super VL,nvidia,-4.216666666666669,-253,mistral-large-4,Mistral Large 4 Preview,65.0,1.0833333333333333,33.0,1.0833333333333333
+26,mistral-large-4,Mistral Large 4 Preview,mistral,-5.299999999999999,-318,qwen3-8-27b,Qwen3.8 27B (Xhigh),281.0,4.683333333333334,141.0,4.683333333333334
+27,qwen3-8-27b,Qwen3.8 27B (Xhigh),alibaba,-9.983333333333327,-599,,,,,,

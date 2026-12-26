@@ -1,0 +1,538 @@
+{
+  "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
+  "access_datetime_utc": "2026-10-27T02:08:13Z",
+  "access_datetime_utc": "2026-10-27T02:08:13Z",
+  "retrieval_method": "curl, no headless browser (page is server-rendered)",
+  "user_agent": "Mozilla/5.0 (reproducibility-audit)",
+  "http_transport": {
+    "http_status": "cached",
+    "bytes_downloaded": 1370460
+  },
+  "raw_body": {
+    "path": "data\\raw\\aa_omniscience_2026-10-27T020813Z.html",
+    "bytes": 1370460,
+    "sha256": "234219efa7682f47494c784d5d19ec9babc642b03fac374f8f5a6efaad2be0a9"
+  },
+  "derived": {
+    "json": "data\\raw\\aa_omniscience_2026-10-27.json",
+    "json_sha256": "59865f5175cf76cde46d14201d48edb91e46ab6fdf50baa87ad95ed1bbadf971",
+    "csv": "data\\frozen\\aa_omniscience_2026-10-27.csv",
+    "csv_sha256": "6a680c177ffaf6a3068f9aaf11f83c78a771521c9f62284a9a01e01be19ebad4",
+    "n_models": 27,
+    "canonical_data_sha256": "1027043b71737a9967a2dae95882f5183eef3237d22e7d26b45060afd03d940e"
+  },
+  "structure": {
+    "payload_offset_bytes": 469588,
+    "records_in_payload": 27,
+    "records_with_omniscience": 27,
+    "dom_model_count_label": "27 of 588 models",
+    "dom_label_occurrences": 13,
+    "index_version_strings": [
+      "v4.3.2",
+      "v4.3.2<!--",
+      "v4.3.2</span><svg",
+      "v4.3.2\\"
+    ]
+  },
+  "integrity_checks": {
+    "identity": "HR == (Acc - OI/100) / (1 - Acc)",
+    "models_checked": 27,
+    "models_skipped": [],
+    "max_abs_deviation": 8.881784197001252e-16,
+    "passes_1e-9": true,
+    "p_definition": "p = attemptRate - Acc - HR*(1-Acc)",
+    "p_n": 27,
+    "p_min": 0.008333333333333304,
+    "p_max": 0.03749999999999998,
+    "p_any_negative": false
+  },
+  "field_inventory": {
+    "aa3dBreakdown": {
+      "present": 18,
+      "null": 0,
+      "absent": 9
+    },
+    "aa3dElo": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "activeParams": {
+      "present": 27,
+      "null": 15,
+      "absent": 0
+    },
+    "aime25": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "analystAgent": {
+      "present": 27,
+      "null": 11,
+      "absent": 0
+    },
+    "analystAgentPassAt1": {
+      "present": 27,
+      "null": 11,
+      "absent": 0
+    },
+    "analystAgentPassAtK": {
+      "present": 27,
+      "null": 11,
+      "absent": 0
+    },
+    "apexAgents": {
+      "present": 27,
+      "null": 25,
+      "absent": 0
+    },
+    "automationBenchBreakdown": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "automationBenchPartialScore": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "briefcaseBreakdown": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "briefcaseElo": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "cacheHitPrice": {
+      "present": 27,
+      "null": 2,
+      "absent": 0
+    },
+    "cacheHitRate": {
+      "present": 27,
+      "null": 1,
+      "absent": 0
+    },
+    "cacheWritePrice": {
+      "present": 27,
+      "null": 17,
+      "absent": 0
+    },
+    "canonicalEvalTokenCounts": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "chartDefaultSelected": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "chartHighlighted": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "code2videoBreakdown": {
+      "present": 19,
+      "null": 0,
+      "absent": 8
+    },
+    "code2videoElo": {
+      "present": 27,
+      "null": 8,
+      "absent": 0
+    },
+    "creator": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "critpt": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "critptAgentic": {
+      "present": 27,
+      "null": 3,
+      "absent": 0
+    },
+    "critptAgenticHard": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "cweBench": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "cweBenchRefusalRate": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "cyberIndex": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "cybergymE2e": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "cybergymE2eRefusalRate": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "deepsecBench": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "deepsecBenchRefusalRate": {
+      "present": 27,
+      "null": 13,
+      "absent": 0
+    },
+    "deprecated": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "enterpriseOpsGym": {
+      "present": 27,
+      "null": 22,
+      "absent": 0
+    },
+    "enterpriseOpsGymAvgConversationTurns": {
+      "present": 27,
+      "null": 22,
+      "absent": 0
+    },
+    "enterpriseOpsGymSuccessRateByDomain": {
+      "present": 5,
+      "null": 0,
+      "absent": 22
+    },
+    "frontierCode": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "gdpPdfAllPass": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "gdpPdfBreakdown": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "gdpval": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "gdpvalBreakdown": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "globalMmluLiteScore": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "gpqa": {
+      "present": 27,
+      "null": 18,
+      "absent": 0
+    },
+    "harveyLab": {
+      "present": 27,
+      "null": 12,
+      "absent": 0
+    },
+    "harveyLabBreakdown": {
+      "present": 15,
+      "null": 0,
+      "absent": 12
+    },
+    "healthbench": {
+      "present": 27,
+      "null": 16,
+      "absent": 0
+    },
+    "healthbenchBreakdown": {
+      "present": 11,
+      "null": 0,
+      "absent": 16
+    },
+    "healthbenchProfessional": {
+      "present": 27,
+      "null": 16,
+      "absent": 0
+    },
+    "healthbenchProfessionalBreakdown": {
+      "present": 11,
+      "null": 0,
+      "absent": 16
+    },
+    "hle": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "hleDiamond": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "id": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "ifbench": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "inputModalityImage": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "inputModalitySpeech": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "inputModalityVideo": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "intelligenceIndex": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "intelligenceIndexIsEstimated": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "isOpenWeights": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "isReasoning": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "itbenchAvgTurnsPerTask": {
+      "present": 27,
+      "null": 19,
+      "absent": 0
+    },
+    "itbenchSre": {
+      "present": 27,
+      "null": 19,
+      "absent": 0
+    },
+    "lcr": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "livecodebench": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "math500": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "medianCanonicalAnswerOutputSpeed": {
+      "present": 27,
+      "null": 1,
+      "absent": 0
+    },
+    "mitigationStatus": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "mlcrAccuracy": {
+      "present": 25,
+      "null": 0,
+      "absent": 2
+    },
+    "mlcrCompleteness": {
+      "present": 25,
+      "null": 0,
+      "absent": 2
+    },
+    "mlcrOverall": {
+      "present": 27,
+      "null": 2,
+      "absent": 0
+    },
+    "mmluPro": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "mmmuPro": {
+      "present": 27,
+      "null": 12,
+      "absent": 0
+    },
+    "name": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "omniscience": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "omniscienceBreakdown": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "opennessBreakdown": {
+      "present": 9,
+      "null": 0,
+      "absent": 18
+    },
+    "opennessIndex": {
+      "present": 27,
+      "null": 18,
+      "absent": 0
+    },
+    "parameters": {
+      "present": 27,
+      "null": 15,
+      "absent": 0
+    },
+    "personalityBenchBreakdown": {
+      "present": 25,
+      "null": 0,
+      "absent": 2
+    },
+    "price1mInputTokens": {
+      "present": 27,
+      "null": 1,
+      "absent": 0
+    },
+    "price1mOutputTokens": {
+      "present": 27,
+      "null": 1,
+      "absent": 0
+    },
+    "release": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "releaseDate": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "scicode": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "shortName": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "sizeClass": {
+      "present": 27,
+      "null": 1,
+      "absent": 0
+    },
+    "slug": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "suffix": {
+      "present": 27,
+      "null": 9,
+      "absent": 0
+    },
+    "tau2": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    },
+    "tauBanking": {
+      "present": 27,
+      "null": 19,
+      "absent": 0
+    },
+    "terminalBench21": {
+      "present": 27,
+      "null": 18,
+      "absent": 0
+    },
+    "terminalBench40": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "terminalBenchScience": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "terminalBenchSciencePassRateByDomain": {
+      "present": 27,
+      "null": 0,
+      "absent": 0
+    },
+    "terminalbenchHard": {
+      "present": 27,
+      "null": 27,
+      "absent": 0
+    }
+  },
+  "caveats": [
+    "Source page exposes no publication date; only the index version string. Cite the retrieval date and the hash, never a 'as of <month>' claim.",
+    "isOpenWeights and parameters disagree for 2 rows (kimi-k3-1-pro, mistral-large-4): parameter counts are published but the flag is false. Any 'open-weight' subset is n=10; 'disclosed parameter count' is n=12. Do not conflate them.",
+    "price1mOutputTokens is 0 for locally-runnable models and null for muse-wonder-full; guard log(price) and state the denominator (n=25).",
+    "All 27 rows were released 2026-07-15..2026-10-26 (103 days; 24 of 27 on or after 2026-09-01). This is a frontier cross-section, not a panel. No trend or drift claims.",
+    "The label '27 of 588 models' is server-rendered (13 occurrences in the HTML, inside a role=combobox span). The number also appears once as an RSC field {\"placeholderTotalCount\":588} -- a field whose own name declares it a placeholder. Quote the label verbatim at most once, attributed; do not derive a percentage, do not write 'of which', and do not state what the denominator counts. 588 is a UI-component field, not a field of any model record.",
+    "Raw-body sha256 is NOT a stable dataset identity: the page is re-deployed often and chunk hashes change. Cite canonical_data_sha256."
+  ],
+  "stability_probe": {
+    "probe_path": "data\\raw\\probe_2nd_fetch_2026-10-27T021010Z.html",
+    "probe_body_sha256": "2d82a49068068bc41860aa0d11aede6cbb977921e54bde654cb29564a0d31af1",
+    "body_bytes_differ": true,
+    "records_identical": true,
+    "canonical_data_sha256_unchanged": true,
+    "value_changes": [],
+    "note": "Body differs only in Next.js build/chunk hashes; all published values identical across a redeploy."
+  }
+}

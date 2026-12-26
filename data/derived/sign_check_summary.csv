@@ -1,0 +1,2 @@
+n_models,n_c_gt_0.5,n_violations_of_sign_theorem,violating_slugs,n_c_le_0.5,n_c_le_0.5_with_OI_positive,c_le_0.5_OI_positive_slugs,n_c_le_0.5_with_OI_negative
+27,8,0,none,19,15,muse-wonder-full; gemini-4-argon; muse-wonder; gpt-6-1-terra; grok-4-7; mimo-v2-6-pro; qwen3-8-max; deepseek-v4-1-flash-1017; glm-5-3; step-5; claude-haiku-5-5; muse-spark-open; gpt-6-luna; reflection-beam; inkling,4

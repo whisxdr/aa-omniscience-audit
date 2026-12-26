@@ -1,0 +1,18 @@
+{
+  "aa_omniscience_2026-10-27.csv": {
+    "expected": "6a680c177ffaf6a3068f9aaf11f83c78a771521c9f62284a9a01e01be19ebad4",
+    "live": "6a680c177ffaf6a3068f9aaf11f83c78a771521c9f62284a9a01e01be19ebad4",
+    "backup": "6a680c177ffaf6a3068f9aaf11f83c78a771521c9f62284a9a01e01be19ebad4",
+    "live_ok": true,
+    "backup_ok": true,
+    "match": true
+  },
+  "aa_omniscience_public_questions_2026-10-27T033231Z.csv": {
+    "expected": "1e04603dafa3bd0d16d8151f07a5eb74c43d90c3a85d2fca120da2359174d02f",
+    "live": "1e04603dafa3bd0d16d8151f07a5eb74c43d90c3a85d2fca120da2359174d02f",
+    "backup": "1e04603dafa3bd0d16d8151f07a5eb74c43d90c3a85d2fca120da2359174d02f",
+    "live_ok": true,
+    "backup_ok": true,
+    "match": true
+  }
+}

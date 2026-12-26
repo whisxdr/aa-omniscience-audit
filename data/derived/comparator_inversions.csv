@@ -1,0 +1,6 @@
+measure,inversions,eligible_pairs,share
+published  i/(1-c),84,195,0.4308
+attempts   i/(1-a),0,195,0.0000
+literal    i/(p+i),34,195,0.1744
+absolute   i,0,195,0.0000
+index      OI (lower worse),0,195,0.0000
